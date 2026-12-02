@@ -64,7 +64,7 @@ const staffPins = {
 
 const claimAccess = ["Jez Stone", "Rachel Wade", "Richard H"];
 
-const pizzaStaff = ["Helen", "Elaine", "Roxy O", "Harvey"];
+const pizzaStaff = ["Helen", "Elaine", "Roxy O", "Harvey", "Sharon"];
 
 const shiftsDiv = document.getElementById("shifts");
 const staffSelect = document.getElementById("staffSelect");
@@ -1216,7 +1216,7 @@ async function claimShift(id) {
     return;
   }
 
-  const pizzaStaff = ["Helen", "Elaine", "Roxy O"];
+  const pizzaStaff = ["Helen", "Elaine", "Roxy O", "Sharon"];
 
   if (shift.role === "Pizza") {
     if (!pizzaStaff.includes(selectedStaff)) {
